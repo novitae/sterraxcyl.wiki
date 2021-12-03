@@ -1,0 +1,11 @@
+[__Summary__](https://github.com/novitae/sterraxcyl/wiki)  
+[__What is Sterra ?__](https://github.com/novitae/sterraxcyl/wiki/What-is-sterra-%3F)  
+[__Example of Usage__](https://github.com/novitae/sterraxcyl/wiki/Examples-of-usage)  
+[__Usage__](https://github.com/novitae/sterraxcyl/wiki/Usage)  
+> [Export module](https://github.com/novitae/sterraxcyl/wiki/Usage#export)  
+> [Analyse module](https://github.com/novitae/sterraxcyl/wiki/Usage#analyse)   
+> [Compare module](https://github.com/novitae/sterraxcyl/wiki/Usage#compare)   
+> [History module](https://github.com/novitae/sterraxcyl/wiki/Usage#history)   
+> [Convert module](https://github.com/novitae/sterraxcyl/wiki/Usage#convert)   
+
+[__Additional notes__](https://github.com/novitae/sterraxcyl/wiki/Additional-notes)   
