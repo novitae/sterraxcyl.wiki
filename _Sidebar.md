@@ -9,7 +9,7 @@
     - [Briefing on files id](https://github.com/novitae/sterraxcyl/wiki/Basic-usage#-to-get-the-path-of-the-file-from-the-id)
     - [Briefing on close circle analysis](https://github.com/novitae/sterraxcyl/wiki/Basic-usage#-to-check-whos-close-to-your-target)
     - [Briefing on list comparaison](https://github.com/novitae/sterraxcyl/wiki/Basic-usage#-compare-lists)
-- [Usage exemple](https://github.com/novitae/sterraxcyl/wiki/Usage-exemple)
+- [Usage examples](https://github.com/novitae/sterraxcyl/wiki/Usage-exemple)
     - _Our exemple target_
     - [Export the list](https://github.com/novitae/sterraxcyl/wiki/Usage-exemple#1%EF%B8%8F⃣-first-thing-to-do-export-the-list)
         - [Get the path and open it](https://github.com/novitae/sterraxcyl/wiki/Usage-exemple#i-have-my-file-id-here-1644146592657094)
